@@ -1,0 +1,64 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>CineBook - Booking Confirmed</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>🎬 CineBook</h1>
+</header>
+
+<section class="movies">
+
+    <h2 style="color: #e5b341;">
+        Booking Confirmed! 🎉
+    </h2>
+
+    <div class="movie" style="width: 350px; margin: 30px auto;">
+
+        <h2>🎟️ Your Movie Ticket</h2>
+
+        <p id="movie"></p>
+        <p id="seats"></p>
+        <p id="tickets"></p>
+        <p id="amount"></p>
+        <p id="bookingId"></p>
+
+        <h3 style="color: green;">
+            SUCCESSFULLY BOOKED!
+        </h3>
+
+        <button onclick="window.location.href='index.html'">
+            Back to Home
+        </button>
+
+    </div>
+
+</section>
+
+<script>
+const params = new URLSearchParams(window.location.search);
+
+document.getElementById("movie").innerText =
+    "Movie: " + (params.get("movie") || "Unknown");
+
+document.getElementById("seats").innerText =
+    "Seats: " + (params.get("seats") || "Unknown");
+
+document.getElementById("tickets").innerText =
+    "Tickets: " + (params.get("count") || "0");
+
+document.getElementById("amount").innerText =
+    "Total: ₹" + (params.get("amount") || "0");
+
+document.getElementById("bookingId").innerText =
+    "Booking ID: CB" + Math.floor(100000 + Math.random() * 900000);
+</script>
+
+</body>
+</html>
+

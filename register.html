@@ -1,0 +1,93 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register | Lumiere Cinema</title>
+
+    <style>
+        body {
+            background: #090714;
+            color: white;
+            font-family: Arial, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        .register-box {
+            background: #171329;
+            padding: 40px;
+            border-radius: 18px;
+            width: 350px;
+            box-shadow: 0 0 25px #a855f755;
+        }
+
+        h1 {
+            color: #d9a5ff;
+            text-align: center;
+        }
+
+        p {
+            text-align: center;
+            color: #c5b8d8;
+        }
+
+        input {
+            width: 100%;
+            padding: 13px;
+            margin: 10px 0;
+            box-sizing: border-box;
+            border: 1px solid #8d65b5;
+            border-radius: 8px;
+            background: #090714;
+            color: white;
+        }
+
+        button {
+            width: 100%;
+            padding: 13px;
+            margin-top: 18px;
+            background: #d9a5ff;
+            border: none;
+            border-radius: 8px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        a {
+            color: #d9a5ff;
+            text-decoration: none;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="register-box">
+        <h1>🎬 Lumiere Cinema</h1>
+        <p>Create your account</p>
+
+        <form action="RegisterServlet" method="post">
+
+            <input type="text" name="name"
+                   placeholder="Full Name" required>
+
+            <input type="email" name="email"
+                   placeholder="Email Address" required>
+
+            <input type="password" name="password"
+                   placeholder="Create Password" required>
+
+            <button type="submit">CREATE ACCOUNT</button>
+
+        </form>
+
+        <p>Already registered? <a href="login.html">Login</a></p>
+        <p><a href="index.html">Back to Home</a></p>
+    </div>
+
+</body>
+</html>
